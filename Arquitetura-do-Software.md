@@ -1,3 +1,4 @@
+
 <div class="markdown-heading">
 <h1 class="heading-element">Visão geral</h1>
 </div>
@@ -47,7 +48,7 @@
     </ul>
 
 <p align="center">
-  [Inserir aqui o diagrama da arquitetura em camadas do Recicla-aí]
+<img width="1681" height="439" alt="image" src="https://github.com/user-attachments/assets/6baab491-6dc4-4a8c-9738-5dabb13d0344" />
 </p>
 
 <div class="markdown-heading">
