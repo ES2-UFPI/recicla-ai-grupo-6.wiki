@@ -118,16 +118,28 @@ O Backend acessa o Banco de Dados para salvar e consultar informações.
 
 O Celery/Redis é acionado pelo backend quando há tarefas demoradas que precisam ser executadas em segundo plano.</p>
 
-<div class="markdown-heading">
-<h1 class="heading-element">Diagrama de implantação</h1>
-</div>
-<p>[Inserir aqui uma descrição textual do diagrama de implantação, explicando como os artefatos de software (aplicação web, API, banco de dados) serão distribuídos nos nós de hardware (servidores, serviços de nuvem, etc.).]</p>
-<p align="center">
-  [Inserir aqui o Diagrama de Implantação do Recicla-aí]
-</p>
-<p>[Fornecer detalhes adicionais sobre a implantação, explicando como as diferentes partes se comunicam na infraestrutura de produção.]</p>
 
-<div class="markdown-heading">
+# Diagrama de Implantação  
+
+Na implantação do ReciclaAi, o **Frontend (React.js)** é executado no **navegador do usuário**, acessando o **Backend (Django + DRF)** hospedado em um servidor web seguro (**HTTPS**).  
+
+O backend se conecta ao **Banco de Dados PostgreSQL com PostGIS**, responsável pelo **armazenamento persistente** e **consultas geoespaciais**. 
+
+Para tarefas assíncronas, o backend envia mensagens ao **Redis**, que atua como **broker**, sendo consumidas pelos **workers do Celery**.  
+
+O sistema também integra serviços externos, como a **API de Geolocalização** para rotas e mapas e o **Firebase** para envio de notificações push.  
+
+Essa organização garante **separação de responsabilidades**, **escalabilidade** e **comunicação segura** entre os módulos.  
+
+![Diagrama de implantação](https://github.com/user-attachments/assets/fad8d15d-4f81-4941-bbfb-da6040bb66a6)
+
+
+
+Em resumo, a arquitetura de implantação atende aos requisitos:  
+- **Funcionais**: autenticação, geolocalização, notificações em tempo real, registros de coleta.  
+- **Não funcionais**: segurança (HTTPS), escalabilidade (Redis + Celery), integridade de dados (PostgreSQL/PostGIS).  
+
+
 <h1 class="heading-element">Definição tecnológica</h1>
 </div>
 <p>O projeto Recicla-aí será desenvolvido utilizando um conjunto de tecnologias modernas e robustas, escolhidas para garantir performance, escalabilidade e uma boa experiência de desenvolvimento. A seguir, detalhamos a stack tecnológica para cada camada da aplicação.</p>
