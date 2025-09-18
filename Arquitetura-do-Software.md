@@ -1,7 +1,51 @@
 <div class="markdown-heading">
 <h1 class="heading-element">Visão geral</h1>
 </div>
-<p>[Descrever aqui a visão geral da arquitetura do projeto Recicla-aí. Explicar o modelo de arquitetura escolhido (ex: camadas, microsserviços, SPA com API, etc.) e como os principais componentes se comunicam entre si.]</p>
+<p>A arquitetura do ReciclaAi segue uma organização top-down, estruturada em módulos principais que se comunicam de forma controlada, visando escalabilidade, manutenção e integração futura com sistemas externos. O padrão adotado é arquitetura em camadas (client–server com API RESTful), adaptado às necessidades do projeto, permitindo a separação clara entre frontend, backend e persistência de dados, além de integração com serviços de terceiros.</p>
+    <h2>Módulos e Sub-sistemas</h2>
+    <h3>Frontend (Aplicação Web)</h3>
+    <ul>
+        <li>Linguagem: TypeScript</li>
+        <li>Framework: React.js</li>
+        <li>Função: Responsável pela interação direta com o usuário (cidadãos, catadores e cooperativas). Fornece interface intuitiva, mapas interativos para localizar pontos de coleta e dashboards para acompanhamento de atividades.</li>
+        <li>Comunicação: Realiza chamadas para a API REST do backend via HTTPS.</li>
+    </ul>
+    <h3>Backend (Serviços e Regras de Negócio)</h3>
+    <ul>
+        <li>Linguagem: Python</li>
+        <li>Framework: Django + Django REST Framework (DRF)</li>
+        <li>Função: Centraliza as regras de negócio, autenticação, gerenciamento de usuários, controle de resíduos e rotas de coleta.</li>
+        <li>Comunicação: Exposição de API RESTful consumida pelo frontend e potenciais integrações externas.</li>
+    </ul>
+    <h3>Banco de Dados</h3>
+    <ul>
+        <li>SGBD: PostgreSQL com PostGIS</li>
+        <li>Função: Armazena informações dos usuários, registros de resíduos, localização de pontos de coleta e dados geoespaciais (mapas, rotas).</li>
+        <li>Comunicação: Conectado ao backend via ORM (Django ORM).</li>
+    </ul>
+    <h2>Regras de Comunicação</h2>
+    <ul>
+        <li>Frontend ↔ Backend: Comunicação via API RESTful, utilizando JSON sobre HTTPS.</li>
+        <li>Backend ↔ Banco de Dados: Conexão segura com PostgreSQL utilizando ORM para abstração de queries.</li>
+        <li>Backend ↔ Serviços Externos: Integração com APIs de geolocalização, sistemas de notificação (Firebase) e autenticação social.</li>
+    </ul>
+    <h2>Bibliotecas e Tecnologias de Terceiros</h2>
+    <ul>
+        <li>Django REST Framework (DRF): Criação de endpoints RESTful.</li>
+        <li>PostGIS: Suporte a dados geoespaciais no PostgreSQL.</li>
+        <li>React.js: Construção de interface reativa e responsiva.</li>
+        <li>TypeScript: Garantia de maior robustez no frontend.</li>
+        <li>Leaflet.js ou Mapbox: Exibição de rotas e pontos de coleta.</li>
+        <li>Firebase: Envio de notificações push.</li>
+    </ul>
+    <h2>Padrão Arquitetural</h2>
+    <p>O padrão adotado é a arquitetura em camadas (Layered Architecture) com separação em:</p>
+    <ul>
+        <li>Camada de apresentação (Frontend)</li>
+        <li>Camada de aplicação (Backend – lógica de negócio e APIs)</li>
+        <li>Camada de dados (Banco de Dados relacional com suporte a dados espaciais)</li>
+    </ul>
+
 <p align="center">
   [Inserir aqui o diagrama da arquitetura em camadas do Recicla-aí]
 </p>
