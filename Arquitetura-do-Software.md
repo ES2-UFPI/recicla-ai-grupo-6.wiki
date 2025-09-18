@@ -9,22 +9,69 @@
 <div class="markdown-heading">
 <h1 class="heading-element">Detalhamento dos módulos</h1>
 </div>
-<p>[Descrever aqui em mais detalhes os principais módulos ou subsistemas da arquitetura que foi definida na visão geral.]</p>
+
 
 <div class="markdown-heading">
 <h3 class="heading-element">Cliente (Frontend)</h3>
 </div>
-<p>[Detalhar o módulo Cliente. Descrever suas responsabilidades, como a renderização da interface com o usuário, o gerenciamento de estado da aplicação, a interação com a API, e os padrões de projeto utilizados, se houver.]</p>
+<p> Desenvolvido em **React.js** (JavaScript).
+
+Responsável por renderizar a interface com o usuário.
+Faz requisições para a API (backend) para cadastro, login, consulta de pontos de coleta e histórico de reciclagem.
+- Exemplos de telas: 
+  - Página inicial com mapa de pontos de coleta
+  - Tela de login e cadastro
+  - Dashboard do usuário com estatísticas de reciclagem</p>
 
 <div class="markdown-heading">
 <h3 class="heading-element">Recicla-aí API (Backend)</h3>
 </div>
-<p>[Detalhar o módulo da API. Descrever suas responsabilidades, como o processamento das regras de negócio (agendamentos, recompensas, etc.), autenticação de usuários, comunicação com o banco de dados e o formato dos dados (ex: JSON). Mencionar os padrões de projeto utilizados, como MVC, se aplicável.]</p>
+<p>Implementada em **Django + Django REST Framework (Python)**.
+
+Centraliza as regras de negócio e fornece serviços para o frontend.
+Principais funcionalidades:
+  - Autenticação e autorização de usuários
+  - Gerenciamento de pontos de coleta
+  - Registro de atividades de reciclagem
+
+Exemplos de endpoints:
+  - POST /usuarios/registrar
+  - POST /usuarios/login
+  - GET /coletas/
+  - POST /coletas/registrar</p>
 
 <div class="markdown-heading">
 <h3 class="heading-element">Banco de Dados</h3>
 </div>
-<p>[Detalhar a camada de dados. Descrever o tipo de banco de dados escolhido (ex: Relacional) e quais são as principais entidades que serão armazenadas (dados de usuários, coletores, cooperativas, agendamentos de coleta, resíduos, etc.).]</p>
+<p>Utiliza PostgreSQL com PostGIS.
+
+Responsável pelo armazenamento persistente das informações.
+- Estruturas principais:
+  - **Usuários**: dados de cadastro, credenciais
+  - **Pontos de Coleta**: localização georreferenciada, tipos de resíduos aceitos
+  - **Coletas/Histórico**: registros de reciclagem feitos pelos usuários
+
+PostGIS permite consultas espaciais, facilitando a busca de pontos próximos.</p>
+
+<div class="markdown-heading">
+<h3 class="heading-element">Tarefas Assícronas</h3>
+</div>
+<p>Gerenciadas com Celery + Redis.
+
+Usadas para processamento em background sem travar a aplicação.
+- Exemplos de tarefas:
+  - Envio de notificações (ex: lembrete de coleta)
+  - Processamento de relatórios de reciclagem
+  - Integrações externas futuras (ex: APIs de prefeituras ou cooperativas).</p>
+
+<div class="markdown-heading">
+<h3 class="heading-element">Integração e Comunicação</h3>
+</div>
+<p> O Frontend se comunica com o Backend via requisições HTTP/REST.
+
+O Backend acessa o Banco de Dados para salvar e consultar informações.
+
+O Celery/Redis é acionado pelo backend quando há tarefas demoradas que precisam ser executadas em segundo plano.</p>
 
 <div class="markdown-heading">
 <h1 class="heading-element">Diagrama de implantação</h1>
