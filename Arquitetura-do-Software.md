@@ -47,6 +47,8 @@
         <li>Camada de dados (Banco de Dados relacional com suporte a dados espaciais)</li>
     </ul>
 
+
+
 <p align="center">
 <img width="1681" height="439" alt="image" src="https://github.com/user-attachments/assets/6baab491-6dc4-4a8c-9738-5dabb13d0344" />
 </p>
@@ -138,8 +140,8 @@
 </div>
 <p><strong>Descrição:</strong> Permite que um usuário encontre pontos de coleta próximos a partir de sua geolocalização. A classe de serviço <code>PontoColetaService</code> atua como uma <strong>Fachada (Facade)</strong>, simplificando a interação entre a View da API e a complexa lógica de consultas geoespaciais no banco de dados PostGIS. A View apenas chama um método simples, como <code>buscar_pontos_proximos(lat, lon)</code>, sem precisar conhecer os detalhes da implementação.</p>
 <p><strong>Diagrama de Sequência:</strong></p>
-<p><strong>Diagrama de Classes:</strong></p>
 
+<img width="2076" height="1155" alt="mermaid-diagram-2025-09-24-210621" src="https://github.com/user-attachments/assets/3d506bc7-086f-4df8-98db-20e7adea7035" />
 
 
 <div class="markdown-heading">
@@ -148,40 +150,7 @@
 <p><strong>Descrição:</strong> O sistema precisa gerar relatórios complexos de reciclagem, que podem conter múltiplas seções (dados do usuário, estatísticas de itens, impacto ambiental, período) e ser exportado em diferentes formatos (PDF, CSV). O padrão <strong>Builder</strong> é usado para separar a construção de um objeto complexo de sua representação final.</p>
 <p>Um objeto <code>Diretor</code> (<code>GeradorDeRelatorios</code>) coordena a construção passo a passo, utilizando um objeto <code>Builder</code> (<code>RelatorioBuilder</code>). Implementações concretas como <code>RelatorioPDFBuilder</code> e <code>RelatorioCSVBuilder</code> definem como cada parte do relatório é construída para um formato específico.</p>
 <p><strong>Diagrama de Classes:</strong></p>
-<pre><code class="language-mermaid">
-classDiagram
-    class GeradorDeRelatorios {
-        -builder: RelatorioBuilder
-        +construirRelatorio()
-    }
-    class RelatorioBuilder {
-        &lt;&lt;interface&gt;&gt;
-        +construirCabecalho()
-        +construirCorpo()
-        +construirRodape()
-        +getResultado()
-    }
-    class RelatorioPDFBuilder {
-        +construirCabecalho()
-        +construirCorpo()
-        +construirRodape()
-        +getResultado(): PDF
-    }
-    class RelatorioCSVBuilder {
-        +construirCabecalho()
-        +construirCorpo()
-        +construirRodape()
-        +getResultado(): CSV
-    }
-    class Relatorio {
-        -partes: list
-        +adicionar(parte)
-    }
-    GeradorDeRelatorios o-- RelatorioBuilder
-    RelatorioBuilder &lt;|-- RelatorioPDFBuilder
-    RelatorioBuilder &lt;|-- RelatorioCSVBuilder
-    RelatorioPDFBuilder ..> Relatorio : cria
-    RelatorioCSVBuilder ..> Relatorio : cria
+<img width="2076" height="1155" alt="mermaid-diagram-2025-09-24-211404" src="https://github.com/user-attachments/assets/b7cc55b7-0f50-439b-a65a-26e855c6db59" />
 </code></pre>
 <p><strong>Por que foi usado?</strong> Permite a criação de diferentes representações de um mesmo objeto (relatório em PDF ou CSV) sem alterar o processo de construção. O código cliente (que solicita o relatório) fica mais limpo e a adição de novos formatos de relatório no futuro se torna trivial.</p>
 
@@ -191,38 +160,10 @@ classDiagram
 <p><strong>Descrição:</strong> O histórico de reciclagem de um usuário é composto por uma lista de diferentes tipos de itens (<code>Papel</code>, <code>Plastico</code>, <code>Vidro</code>, etc.). Precisamos executar diversas operações sobre essa lista, como calcular a pontuação total, gerar um relatório de impacto ambiental ou verificar elegibilidade para bônus. O padrão <strong>Visitor</strong> permite adicionar novas operações a essas classes de itens sem modificá-las.</p>
 <p>Criamos uma interface <code>ItemVisitor</code> com métodos <code>visit(Papel)</code>, <code>visit(Plastico)</code>, etc. Operações concretas, como <code>CalculadoraPontosVisitor</code> ou <code>ImpactoAmbientalVisitor</code>, implementam essa interface. Cada classe de item (<code>Papel</code>, <code>Plastico</code>) tem um método <code>accept(visitor)</code>, que chama o método correspondente do visitor.</p>
 <p><strong>Diagrama de Classes:</strong></p>
-<pre><code class="language-mermaid">
-classDiagram
-    class ItemReciclavel {
-        &lt;&lt;interface&gt;&gt;
-        +accept(v: ItemVisitor)
-    }
-    class Papel {
-        +accept(v: ItemVisitor)
-    }
-    class Vidro {
-        +accept(v: ItemVisitor)
-    }
-    class ItemVisitor {
-        &lt;&lt;interface&gt;&gt;
-        +visitPapel(p: Papel)
-        +visitVidro(v: Vidro)
-    }
-    class CalculadoraPontosVisitor {
-        +pontos: int
-        +visitPapel(p: Papel)
-        +visitVidro(v: Vidro)
-    }
-    class ImpactoAmbientalVisitor {
-        +co2_economizado: float
-        +visitPapel(p: Papel)
-        +visitVidro(v: Vidro)
-    }
-    ItemReciclavel &lt;|-- Papel
-    ItemReciclavel &lt;|-- Vidro
-    ItemVisitor &lt;|-- CalculadoraPontosVisitor
-    ItemVisitor &lt;|-- ImpactoAmbientalVisitor
-    ItemReciclavel o-- ItemVisitor
+
+<img width="2076" height="1155" alt="mermaid-diagram-2025-09-24-211636" src="https://github.com/user-attachments/assets/f145d96d-13dd-428a-bd7a-92edefc33aca" />
+
+
 </code></pre>
 <p><strong>Por que foi usado?</strong> Para adicionar uma nova operação (ex: "Calcular valor monetário para cooperativa"), basta criar um novo Visitor. Não é necessário alterar nenhuma das classes de itens, que podem ser consideradas estáveis. Isso mantém o código limpo, coeso e aderente ao Princípio Aberto/Fechado.</p>
 
@@ -232,30 +173,7 @@ classDiagram
 <p><strong>Descrição:</strong> Os materiais recicláveis podem ser organizados em uma estrutura de árvore. Por exemplo, a categoria "Embalagens" pode conter "Plásticos" e "Metais". Por sua vez, "Plásticos" pode conter itens individuais como "Garrafa PET" e "Saco de Lixo". O padrão <strong>Composite</strong> é usado para tratar tanto objetos individuais (folhas, "Garrafa PET") quanto composições de objetos (nós, "Plásticos") de maneira uniforme.</p>
 <p>Criamos uma interface comum <code>ComponenteMaterial</code> com operações como <code>calcularPontuacao()</code>. A classe <code>Material</code> (folha) implementa essa operação diretamente. A classe <code>Categoria</code> (nó) também implementa a operação, mas a delega para cada um de seus filhos, somando os resultados.</p>
 <p><strong>Diagrama de Classes:</strong></p>
-<pre><code class="language-mermaid">
-classDiagram
-    class ComponenteMaterial {
-        &lt;&lt;interface&gt;&gt;
-        +get_nome(): string
-        +calcular_pontuacao(): int
-    }
-    class Material {
-        -nome: string
-        -pontos: int
-        +get_nome(): string
-        +calcular_pontuacao(): int
-    }
-    class Categoria {
-        -nome: string
-        -filhos: ComponenteMaterial[]
-        +adicionar(c: ComponenteMaterial)
-        +remover(c: ComponenteMaterial)
-        +get_nome(): string
-        +calcular_pontuacao(): int
-    }
-    ComponenteMaterial &lt;|-- Material
-    ComponenteMaterial &lt;|-- Categoria
-    Categoria "1" o-- "*" ComponenteMaterial
+<img width="2076" height="1155" alt="mermaid-diagram-2025-09-24-211847" src="https://github.com/user-attachments/assets/af17af57-ceb7-4c90-a9fd-e043dc7a80d6" />
 </code></pre>
 <p><strong>Por que foi usado?</strong> Simplifica o código cliente, que não precisa se preocupar se está lidando com um item individual ou uma categoria inteira. Ele pode chamar <code>calcular_pontuacao()</code> em qualquer objeto do tipo <code>ComponenteMaterial</code>, e a estrutura hierárquica se encarrega do resto. Isso torna o sistema mais flexível para adicionar novos materiais e categorias.</p>
 
