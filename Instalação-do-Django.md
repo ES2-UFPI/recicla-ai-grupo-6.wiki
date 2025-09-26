@@ -6,4 +6,4 @@ Depois que o ambiente virtual foi criado e ativado, acione o comando
 para instalar Django. Para verificar se o processo foi um sucesso, inicie o interpretador de python e teste o comando
 <pre><code>>>> import django
 >>> print(django.get_version())</code></pre>
-Se um número for impresso, o processo foi um sucesso.
+Se algum número for impresso, o processo foi um sucesso.
