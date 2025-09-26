@@ -11,8 +11,6 @@ Como a aplicação trabalha extensivamente com mapas, é fundamental o suporte a
 
 ## Objetivos do Tutorial
 
-## Objetivos do Tutorial
-
 - **Instalação** do PostgreSQL e habilitação do PostGIS
 - **Exemplo prático**, incluindo:
   - **Criação e configuração** de tabelas espaciais
