@@ -6,6 +6,7 @@ Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 [PostgreSQL](https://youtu.be/M5-jrq_jjG8), por Francisco Rafael
 
 [Tutorial em vídeo de Django](https://1drv.ms/v/c/7ce7388f23550f76/EV9LjJjJruZBlqm2Wth3xU8B3jJlmhfozIiPmsktLvpkEA), por Rafael Vaz Rocha
+
 [React.js](https://drive.google.com/file/d/1AXExkb_lZ0Fpgf7FBXyHnZtEQ_FfI--o/view?usp=drive_link), por Bernardo Cavalcante
 
 # Páginas
