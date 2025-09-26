@@ -13,7 +13,7 @@ Como a aplicação trabalha extensivamente com mapas, é fundamental o suporte a
 
 - **Instalação** do PostgreSQL e habilitação do PostGIS
 - **Exemplo prático**, incluindo:
-  - **Criação e configuração** de tabelas espaciais
+  - **Criação e configuração** do banco de dados e da tabela
   - **Inserção de dados** via SQL e Python
   - **Consultas básicas e espaciais** para análise de dados geográficos
 
@@ -40,7 +40,14 @@ CREATE EXTENSION postgis;
 
 ---
 
-## 2. Criação de Tabela Espacial
+## 2. Criação do Banco de Dados e Tabela
+
+### Criar Banco de Dados
+
+No vídeo, o banco de dados foi criado usando a interface visual do pgAdmin 4:
+1. No painel Databases, clique com o botão direito e então em Create Database
+2. Defina o nome do banco (por exemplo, geografia)
+3. Clique em Save
 
 ### Estrutura da Tabela
 
@@ -67,7 +74,7 @@ O **4326** é o identificador do sistema de referência espacial **WGS84** (Worl
 ## 3. Inserção de Dados via SQL
 
 ### Inserindo Capitais do Nordeste
-Neste exemplo, inicialmente vamos inserir todas as capitais exceto Natal.
+Neste exemplo, inicialmente vamos inserir todas as capitais exceto Natal, que vai ser inserida com o script Python.
 
 ```sql
 INSERT INTO capitais (nome, geom) VALUES
@@ -179,10 +186,10 @@ SELECT
             geom::geography, 
             (SELECT geom FROM capitais WHERE nome = 'Teresina')::geography
         )
-    ) AS distancia_metros
+    ) AS geom
 FROM capitais
 WHERE nome <> 'Teresina'
-ORDER BY distancia_metros ASC;
+ORDER BY geom ASC;
 ```
 
 **Retorno**: Retorna as cidades em ordem crescente de distância à Teresina, da mais próxima às mais distantes.
