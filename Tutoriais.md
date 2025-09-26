@@ -6,5 +6,5 @@ Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 Páginas
 Versões escritas referentes aos vídeos tutoriais.
 
-[Tutorial Escrito: Testando uma API Django com Postman](Tutorial-Escrito-Postman)
+[Tutorial Escrito: Testando uma API Django com Postman](Tutorial-Escrito-Postman), por Alex Soares Nunes
 
