@@ -1,9 +1,11 @@
-Vídeos
+# Vídeos
 Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 
 [Postman](https://drive.google.com/file/d/1BL9jqIESmxdBDfLoTu-t3e5Y5Pb_InvA/view?usp=sharing), por Alex Soares Nunes
+[PostgreSQL](https://youtu.be/M5-jrq_jjG8), por Francisco Rafael
+[Tutorial em vídeo de Django](https://1drv.ms/v/c/7ce7388f23550f76/EV9LjJjJruZBlqm2Wth3xU8B3jJlmhfozIiPmsktLvpkEA), por Rafael Vaz
 
-Páginas
+# Páginas
 Versões escritas referentes aos vídeos tutoriais.
 
 [Tutorial Escrito: Testando uma API Django com Postman](Tutorial-Escrito-Postman), por Alex Soares Nunes
@@ -14,4 +16,3 @@ Versões escritas referentes aos vídeos tutoriais.
 
 [Tutorial Escrito: Django](https://github.com/ES2-UFPI/recicla-ai-grupo-6/wiki/Criando-um-projeto-em-Django), por Rafael Vaz Rocha
 
-[Tutorial em vídeo de Django](https://1drv.ms/v/c/7ce7388f23550f76/EV9LjJjJruZBlqm2Wth3xU8B3jJlmhfozIiPmsktLvpkEA)
