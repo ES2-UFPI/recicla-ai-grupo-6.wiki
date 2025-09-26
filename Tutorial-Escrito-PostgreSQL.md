@@ -1,5 +1,3 @@
-# Tutorial PostgreSQL
-
 ## Introdução
 
 Para nossa aplicação, utilizamos **PostgreSQL**, um sistema de banco de dados relacional robusto, confiável e amplamente adotado no mercado. 
