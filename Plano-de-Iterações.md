@@ -2,7 +2,8 @@
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Autor |
-|04/10/2025|0.1|Sprint 1: Planejamento|[Rafael Vaz](https://github.com/rafaelvzr)|
+|---|---|---|---|
+|04/10/2025 | 0.1 | Sprint 1: Planejamento | [Rafael Vaz](https://github.com/rafaelvzr) |
 | — | — | — | — |
 | — | — | — | — |
 
