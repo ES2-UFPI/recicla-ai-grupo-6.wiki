@@ -2,7 +2,7 @@
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Autor |
-|---|---|---|---|
+|04/10/2025|0.1|Sprint 1: Planejamento|[Rafael Vaz](https://github.com/rafaelvzr)|
 | — | — | — | — |
 | — | — | — | — |
 
@@ -20,9 +20,10 @@
 ## Papéis  
 | Papel | Nome |
 |---|---|
-| Desenvolvedor / Avaliador |  |
-| Desenvolvedor / Avaliador |  |
-| — | — |
+| Dono do Produto / Desenvolvedor / Avaliador | [Rafael Vaz](https://github.com/rafaelvzr)  |
+| Desenvolvedor / Avaliador | [Bernardo Cavalcante](https://github.com/Bernardoc14) |
+| Desenvolvedor / Avaliador | [Alex Nunes](https://github.com/AlexSoaresNunes98) |
+| Desenvolvedor / Avaliador | [Francisco Rafael](https://github.com/rafaell-mns) |
 
 ## História Planejada do Sprint  
 | Caso de Uso | Tarefa | Issue(s) | Pontos | Responsável | Finalizada? |
