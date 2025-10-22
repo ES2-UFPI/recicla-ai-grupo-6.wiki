@@ -37,9 +37,10 @@
 ## Avaliação do Desempenho  
 | Membro | Desempenho | Avaliação |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| [Rafael Vaz](https://github.com/rafaelvzr) | Executou com êxito suas atividades relacionadas ao backend da aplicação. | 1.0 |
+| [Bernardo Cavalcante](https://github.com/Bernardoc14) | Executou com êxito suas atividades relacionadas ao front-end da aplicação. | 1.0 |
+| [Alex Nunes](https://github.com/AlexSoaresNunes98) | Executou com êxito suas atividades relacionadas ao back-end da aplicação. | 1.0 |
+| [Francisco Rafael](https://github.com/rafaell-mns) | Executou com êxito suas atividades relacionadas ao back-end da aplicação. | 1.0 |
 
 ## Sprint Review  
 
