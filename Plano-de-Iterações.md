@@ -55,22 +55,28 @@ Feitas posteriormente:
 ## Sprint Review  
 
 ### Planejado  
-- item 1  
-- item 2  
-- item 3  
+- Sistema de cadastro e login dos 3 tipos de usuários
+- Frontend da home
+- Solicitar coleta pelo aplicativo
+- Visualização de entrega pelo coletor
+- Confirmação de entrega pela cooperativa
+- Cadastro de items pela cooperativa ao receber uma entrega
 
 ### Implementado  
-- item A  
-- item B  
+- Sistema de cadastro e login dos 3 tipos de usuários
+- Frontend da home
+- Solicitar coleta pelo aplicativo
 
 ## Sprint Retrospective  
 
 ### Problemas  
-- problema 1  
-- problema 2  
+- Dificuldade da quebra dos estórias de usuário em problemas que poderiam ser executados por um desenvolvedor sozinho.
+- Má definição da prioridade dos itens, ou seja, quais itens deveriam ir para o backlog.
+- Mal planejamento da sprint. Primeiramente colocou-se poucos itens no backlog e depois colocou-se demasiadamente.
+- Uso correto do padrão de nomear commit.
 
 ### Ações  
-- ação 1  
-- ação 2  
+- Na próxima sprint conseguiremos planejar melhor a sprint graças à experiência que obtemos. Será mais fácil quebrar as estórias em problemas menores e calcular quantas devem realmente ir para a sprint.
+- Nomear cada commit com a issue correspondente.
 
 ---
