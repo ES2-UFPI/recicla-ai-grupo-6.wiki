@@ -79,4 +79,27 @@ Feitas posteriormente:
 - Na próxima sprint conseguiremos planejar melhor a sprint graças à experiência que obtemos. Será mais fácil quebrar as estórias em problemas menores e calcular quantas devem realmente ir para a sprint.
 - Nomear cada commit com a issue correspondente.
 
+# 2ª iteração
+## Informações do Sprint
+| Descrição | Valor |
+|---|---|
+| Data de Início | 06/11/2025 |
+| Data de Término | 20/11/2025 |
+| Total de Pontos |  |
+| Duração | 14 dias |
+| Líder | [Rafael Vaz](https://github.com/rafaelvzr) |
+
+## Papéis  
+| Papel | Nome |
+|---|---|
+| Dono do Produto / Desenvolvedor / Avaliador | [Rafael Vaz](https://github.com/rafaelvzr)  |
+| Desenvolvedor / Avaliador | [Bernardo Cavalcante](https://github.com/Bernardoc14) |
+| Desenvolvedor / Avaliador | [Alex Nunes](https://github.com/AlexSoaresNunes98) |
+| Desenvolvedor / Avaliador | [Francisco Rafael](https://github.com/rafaell-mns) |
+
+## História Planejada do Sprint  
+| História de Usuário | Tarefa | Issue(s) | Pontos | Responsável | Finalizada? |
+|---|---|---|---|---|---|
+
+
 ---
