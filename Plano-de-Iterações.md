@@ -4,8 +4,7 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 |04/10/2025 | 0.1 | Sprint 1: Planejamento | [Rafael Vaz](https://github.com/rafaelvzr) |
-| — | — | — | — |
-| — | — | — | — |
+| 06/11/2025 | 1.0 | Sprint 2: Planejamento | [Rafael Vaz](https://github.com/rafaelvzr) |
 
 # 1ª iteração
 
@@ -85,7 +84,7 @@ Feitas posteriormente:
 |---|---|
 | Data de Início | 06/11/2025 |
 | Data de Término | 20/11/2025 |
-| Total de Pontos |  |
+| Total de Pontos | 155 |
 | Duração | 14 dias |
 | Líder | [Rafael Vaz](https://github.com/rafaelvzr) |
 
@@ -100,6 +99,9 @@ Feitas posteriormente:
 ## História Planejada do Sprint  
 | História de Usuário | Tarefa | Issue(s) | Pontos | Responsável | Finalizada? |
 |---|---|---|---|---|---|
+|Visualização de entrega pelo coletor #56 | [Frontend Visualização de entrega pelo coletor #57](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/57), [Backend Visualização de entrega pelo coletor #58](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/58) | [Frontend Visualização de entrega pelo coletor #57](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/57), [Backend Visualização de entrega pelo coletor #58](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/58) | 21 |[Bernardo Cavalcante](https://github.com/Bernardoc14), [Francisco Rafael](https://github.com/rafaell-mns), [Rafael Vaz](https://github.com/rafaelvzr), [Alex Nunes](https://github.com/AlexSoaresNunes98)|---|
+|Confirmação de entrega pela cooperativa [#50](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/50)|Backend Confirmação de entrega pela cooperativa [#52](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/52)|Backend Confirmação de entrega pela cooperativa [#52](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/52)|8|[Bernardo Cavalcante](https://github.com/Bernardoc14), [Francisco Rafael](https://github.com/rafaell-mns), [Rafael Vaz](https://github.com/rafaelvzr), [Alex Nunes](https://github.com/AlexSoaresNunes98)|---|
+|Cadastro de items pela cooperativa [#53](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/53)|Backend Cadastro de items pela cooperativa [#55](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/55)|Backend Cadastro de items pela cooperativa [#55](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/55)|5|[Bernardo Cavalcante](https://github.com/Bernardoc14), [Francisco Rafael](https://github.com/rafaell-mns), [Rafael Vaz](https://github.com/rafaelvzr), [Alex Nunes](https://github.com/AlexSoaresNunes98)|---|
 
 
 ---
