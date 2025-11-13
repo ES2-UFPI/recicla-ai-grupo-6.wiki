@@ -1,4 +1,4 @@
-#1. Criando um projeto
+# 1. Criando um projeto
 Vamos configurar algumas configurações iniciais. Isto é, precisaremos gerar um código para iniciar um projeto Django – uma coleção de configurações para uma instância do Django, incluindo configuração do banco de dados, opções específicas do Django e configurações específicas da aplicação.
 
 Pela linha de comando, cd para dentro de um diretório onde você gostaria de armazenar seu código e crie um novo diretório chamado `djangotutorial`. (Esse nome de diretório não importa para o Django; você pode renomeá-lo para qualquer coisa que quiser.)
@@ -47,7 +47,7 @@ Agora que o servidor está funcionando, visite `http://127.0.0.1:8000/` no seu n
 
 Você iniciou o servidor de desenvolvimento do Django, um servidor web leve escrito exclusivamente em Python.
 
-#2. Criando a aplicação de enquetes: Polls
+# 2. Criando a aplicação de enquetes: Polls
 Agora que seu ambiente – um “projeto” – está configurado, você está pronto para começar o trabalho. 
 
 Cada aplicação que você escreve no Django consiste de um pacote Python que segue uma certa convenção. O Django vem com um utilitário que gera automaticamente a estrutura básica de diretório de uma aplicação, então você pode se concentrar apenas em escrever código em vez de ficar criando diretórios.
@@ -69,7 +69,7 @@ Isto criará um diretório `polls`, com a seguinte estrutura:
 
 Esta estrutura de diretório irá abrigar a aplicação de enquete.
 
-##2.1 Escreva sua primeira view
+## 2.1 Escreva sua primeira view
 Hora de criar a primeira view. Abra o arquivo `polls/views.py` e ponha o seguinte código em Python dentro dele:
 
 <pre><code>from django.http import HttpResponse
