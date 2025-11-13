@@ -1,1 +1,5 @@
-Welcome to the recicla-ai-grupo-6 wiki!
+O ReciclaAi é um aplicativo que busca melhorar o meio ambiente ao aproximar diferentes atores sociais para facilitar o processo de reciclagem. Através de uma interface limpa e de recompensas diversas, os três principais pilares da reciclagem, produtores, coletores e cooperativas de reciclagem conseguem achar nesse aplicativo um sistema que atende a suas necessidades.
+# Equipe
+# Tutoriais
+# Arquiteturas
+
