@@ -152,7 +152,7 @@ Feitas posteriormente:
 | [Rafael Vaz](https://github.com/rafaelvzr) | [#85](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/85) |
 | [Bernardo Cavalcante](https://github.com/Bernardoc14) | [#76](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/76), [#107](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/107) |
 | [Alex Nunes](https://github.com/AlexSoaresNunes98) | [#75](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/75) |
-| [Francisco Rafael](https://github.com/rafaell-mns) | [#77](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/77) |
+| [Francisco Rafael](https://github.com/rafaell-mns) | [#81](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/81) |
 
 ## Padrões de projeto implementados
 ### Padrão Facade
