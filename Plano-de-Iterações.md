@@ -99,16 +99,76 @@ Feitas posteriormente:
 ## História Planejada do Sprint  
 | História de Usuário | Tarefa | Issue(s) | Pontos | Finalizada? |
 |---|---|---|---|---|
-|Visualização de entrega pelo coletor [#56](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/56) | Frontend Visualização de entrega pelo coletor, Backend Visualização de entrega pelo coletor | [#57](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/57), [#58](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/58) | 21 |---|
-|Confirmação de entrega pela cooperativa [#50](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/50)|Backend Confirmação de entrega pela cooperativa |[#52](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/52)|8|---|
-|Cadastro de items pela cooperativa [#53](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/53)|Backend Cadastro de items pela cooperativa |[#55](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/55)|5|---|
-|Escolha de cooperativa pelo coletor [#59](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/59)|Backend Escolha de cooperativa pelo coletor | [#61](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/61)|8|---|
-|Categorização de resíduos [#14](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/14)|Backend Categorização de resíduos, Frontend Categorização de resíduos | [#83](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/83), [#86](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/86)|21|---|
-|Receber Recompensas [#8](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/8)| Backend - Receber Recompensas, Frontend - Receber Recompensas |[#77](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/77), [#78](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/78)|16|---|
-|Avaliar produtor [#4](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/4)| Backend Avaliar produtor, Frontend Avaliar produtor |[#75](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/75), [#76](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/76)|8|---|---|
-|Visualizar pontos de entrega [#5](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/5)| Mapa no react, Integração no banco de dados |[#88](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/88), [#89](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/89)|34|---|---|
-|Receber Avaliações como coletor [#9](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/9)| Frontend Receber Avaliações como coletor, Backend Receber Avaliações como coletor |[#84](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/84), [#85](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/85)|8|---|---|
-|Notificações aos coletores [#10](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/10)| Frontend Notificações aos coletores, backend notificações aos coletores |[#81](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/81), [#82](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/82)|21|---|---|
+|Visualização de entrega pelo coletor [#56](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/56) | Frontend Visualização de entrega pelo coletor, Backend Visualização de entrega pelo coletor | [#57](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/57), [#58](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/58) | 21 |✅|
+|Confirmação de entrega pela cooperativa [#50](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/50)|Backend Confirmação de entrega pela cooperativa |[#52](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/52)|8|✅|
+|Cadastro de items pela cooperativa [#53](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/53)|Backend Cadastro de items pela cooperativa |[#55](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/55)|5|✅|
+|Escolha de cooperativa pelo coletor [#59](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/59)|Backend Escolha de cooperativa pelo coletor | [#61](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/61)|8|✅|
+|Categorização de resíduos [#14](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/14)|Backend Categorização de resíduos, Frontend Categorização de resíduos | [#83](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/83), [#86](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/86)|21|✅|
+|Receber Recompensas [#8](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/8)| Backend - Receber Recompensas, Frontend - Receber Recompensas |[#77](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/77), [#78](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/78)|16|❌|
+|Avaliar produtor [#4](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/4)| Backend Avaliar produtor, Frontend Avaliar produtor |[#75](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/75), [#76](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/76)|8|✅|
+|Visualizar pontos de entrega [#5](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/5)| Mapa no react, Integração no banco de dados |[#88](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/88), [#89](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/89)|34|✅|
+|Receber Avaliações como coletor [#9](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/9)| Frontend Receber Avaliações como coletor, Backend Receber Avaliações como coletor |[#84](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/84), [#85](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/85)|8|✅|
+|Notificações aos coletores [#10](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/10)| Frontend Notificações aos coletores, backend notificações aos coletores |[#81](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/81), [#82](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/82)|21|❌|
 
+## Avaliação do Desempenho  
+| Membro | Desempenho | Avaliação |
+|---|---|---|
+| [Rafael Vaz](https://github.com/rafaelvzr) | Executou com êxito suas atividades relacionadas ao backend da aplicação. | 1.0 |
+| [Bernardo Cavalcante](https://github.com/Bernardoc14) | Executou com êxito suas atividades relacionadas ao front-end da aplicação. | 1.0 |
+| [Alex Nunes](https://github.com/AlexSoaresNunes98) | Executou com êxito suas atividades relacionadas ao back-end da aplicação. | 1.0 |
+| [Francisco Rafael](https://github.com/rafaell-mns) | Executou com êxito suas atividades relacionadas ao back-end da aplicação. | 1.0 |
 
----
+## Sprint Review  
+
+### Planejado  
+- Terminar fluxo de entrega
+- Escolha de cooperativa
+- Categorização de resíduo
+- Avaliação de produtores e coletores 
+- Mapa
+- Recompensa para os produtores
+- Notificação aos coletores
+
+### Implementado  
+- Terminar fluxo de entrega
+- Escolha de cooperativa
+- Categorização de resíduo
+- Avaliação de produtores e coletores 
+- Mapa
+
+## Sprint Retrospective  
+
+### Problemas  
+- Integração com banco de dados.
+- Problemas com registro das etapas do TDD.
+- Subestimação das dificuldades de itens do backlog, e com isso dificuldade de terminar todos os itens planejados.
+
+### Ações  
+- Planejar melhor a sprint graças à experiência que obtemos das tecnologias. 
+
+## Testes implementados
+| Membro | Issue testado |
+|---|---|
+| [Rafael Vaz](https://github.com/rafaelvzr) | [#85](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/85) |
+| [Bernardo Cavalcante](https://github.com/Bernardoc14) | [#76](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/76), [#107](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/107) |
+| [Alex Nunes](https://github.com/AlexSoaresNunes98) | [#75](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/75) |
+| [Francisco Rafael](https://github.com/rafaell-mns) | [#77](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/77) |
+
+## Padrões de projeto implementados
+### Padrão Facade
+
+Onde: No Frontend, no arquivo apiFetch.ts (ou api.ts).
+
+Justificativa: Em vez de espalhar chamadas fetch() puras e complexas por todos os componentes (configurando headers, tokens, base URL manualmente a cada vez), criaramos um módulo central (apiFetch) que simplifica essa interação.
+
+### Padrão Observer
+
+Onde: No Frontend, no arquivo ColetorHome.tsx.
+
+A Justificativa: Implementamos um sistema de eventos para atualizar a lista de cooperativas sem precisar passar "props" por toda a árvore de componentes ou usar um gerenciador de estado complexo para isso.
+
+### Padrão Strategy
+
+Onde: No Backend, no arquivo permissions.py (Classe IsProdutor).
+
+A Justificativa: Precisavámos de diferentes algoritmos de verificação de acesso (autenticação) dependendo da situação. Em vez de encher as Views de if/else, vocês encapsularam a lógica de decisão em uma classe separada.
