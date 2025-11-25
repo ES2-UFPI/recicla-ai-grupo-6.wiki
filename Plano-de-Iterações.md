@@ -150,7 +150,7 @@ Feitas posteriormente:
 | Membro | Issue testado | Commit do teste |
 |---|---|---|
 | [Rafael Vaz](https://github.com/rafaelvzr) | [#85](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/85) | --- |
-| [Bernardo Cavalcante](https://github.com/Bernardoc14) | [#76](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/76), [#107](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/107) | https://github.com/ES2-UFPI/recicla-ai-grupo-6/pull/106 |
+| [Bernardo Cavalcante](https://github.com/Bernardoc14) | [#107](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/107) | https://github.com/ES2-UFPI/recicla-ai-grupo-6/pull/106 |
 | [Alex Nunes](https://github.com/AlexSoaresNunes98) | [#75](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/75) | https://github.com/ES2-UFPI/recicla-ai-grupo-6/pull/104 |
 | [Francisco Rafael](https://github.com/rafaell-mns) | [#81](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/81) | https://github.com/ES2-UFPI/recicla-ai-grupo-6/pull/101 |
 
