@@ -13,7 +13,9 @@ O ReciclaAi é um aplicativo que busca melhorar o meio ambiente ao aproximar dif
 # Tutorial de instalação
 
 ## Bibliotecas python
-Para instalar a aplicação para rodá-la localmente, você deve primeiramente iniciar um ambiente virtual em python. Em seguida, baixe as bibliotecas
+Uma versão online do projeto está disponível em https://front-end-itsk.onrender.com/. Se você optar por rodar localmente, o que involve instalação de bibliotecas adicionais, siga o tutorial abaixo.
+
+Você deve primeiramente iniciar um ambiente virtual em python. Em seguida, baixe as bibliotecas
 
 <pre><code>asgiref==3.10.0
 certifi==2025.11.12
@@ -37,7 +39,8 @@ no ambiente virtual.
 Logo em seguida, você precisará baixar um servidor local do banco de dados [PostgreeSQL](https://www.postgresql.org/). Configure o banco de dados, selecionando o servidor como host local, escolha uma porta, um nome de usuário e a senha para este usuário.
 
 ## Instalação das bibliotecas de geolocalização
-###Instalar as bibliotecas nativas
+
+### Instalar as bibliotecas nativas
 Opção A — OSGeo4W (recomendado)
 
 Baixe o instalador OSGeo4W 64-bit (Advanced Install).
