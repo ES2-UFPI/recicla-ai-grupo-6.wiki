@@ -171,4 +171,4 @@ A Justificativa: Implementamos um sistema de eventos para atualizar a lista de c
 
 Onde: No Backend, no arquivo permissions.py (Classe IsProdutor).
 
-A Justificativa: Precisavámos de diferentes algoritmos de verificação de acesso (autenticação) dependendo da situação. Em vez de encher as Views de if/else, vocês encapsularam a lógica de decisão em uma classe separada.
+A Justificativa: Precisavámos de diferentes algoritmos de verificação de acesso (autenticação) dependendo da situação. Em vez de encher as Views de if/else, encapsulamos a lógica de decisão em uma classe separada.
