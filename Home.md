@@ -10,28 +10,139 @@ O ReciclaAi é um aplicativo que busca melhorar o meio ambiente ao aproximar dif
 
 [Francisco Rafael](https://github.com/rafaell-mns)
 
-# Tutoriais
+# Tutorial de instalação
 
-## Vídeos
-Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
+## Bibliotecas python
+Para instalar a aplicação para rodá-la localmente, você deve primeiramente iniciar um ambiente virtual em python. Em seguida, baixe as bibliotecas
 
-[Postman](https://drive.google.com/file/d/1BL9jqIESmxdBDfLoTu-t3e5Y5Pb_InvA/view?usp=sharing), por Alex Soares Nunes
+<pre><code>asgiref==3.10.0
+certifi==2025.11.12
+charset-normalizer==3.4.4
+Django==5.2.7
+django-cors-headers==4.9.0
+djangorestframework==3.16.1
+djangorestframework_simplejwt==5.5.1
+idna==3.11
+psycopg==3.2.10
+psycopg-binary==3.2.10
+PyJWT==2.10.1
+requests==2.32.5
+sqlparse==0.5.3
+tzdata==2025.2
+urllib3==2.5.0</code></pre>
 
-[PostgreSQL](https://youtu.be/M5-jrq_jjG8), por Francisco Rafael
+no ambiente virtual.
 
-[Tutorial em vídeo de Django](https://1drv.ms/v/c/7ce7388f23550f76/EV9LjJjJruZBlqm2Wth3xU8B3jJlmhfozIiPmsktLvpkEA), por Rafael Vaz Rocha
+## Instalação e configuração do banco de dados
+Logo em seguida, você precisará baixar um servidor local do banco de dados [PostgreeSQL](https://www.postgresql.org/). Configure o banco de dados, selecionando o servidor como host local, escolha uma porta, um nome de usuário e a senha para este usuário.
 
-[React.js](https://drive.google.com/file/d/1AXExkb_lZ0Fpgf7FBXyHnZtEQ_FfI--o/view?usp=drive_link), por Bernardo Cavalcante
+## Instalação das bibliotecas de geolocalização
+###Instalar as bibliotecas nativas
+Opção A — OSGeo4W (recomendado)
 
-## Páginas
-Versões escritas referentes aos vídeos tutoriais.
+Baixe o instalador OSGeo4W 64-bit (Advanced Install).
 
-[Tutorial Escrito: Testando uma API Django com Postman](Tutorial-Escrito-Postman), por Alex Soares Nunes
+Selecione os pacotes:
 
-[Tutorial Escrito: Preparando o ambiente do Reatc.js](https://github.com/ES2-UFPI/recicla-ai-grupo-6/wiki/Tutorial-Escrito-React.js), por Bernardo Cavalcante
+<pre><code>gdal
+geos
+proj</code></pre>
 
-[Tutorial Escrito: PostgreSQL + PostGIS](https://github.com/ES2-UFPI/recicla-ai-grupo-6/wiki/Tutorial-Escrito-PostgreSQL), por Francisco Rafael
+Confirme o diretório de instalação, geralmente:
 
-[Tutorial Escrito: Django](https://github.com/ES2-UFPI/recicla-ai-grupo-6/wiki/Criando-um-projeto-em-Django), por Rafael Vaz Rocha
+    C:\OSGeo4W
+
+Opção B — QGIS (alternativa prática)
+
+Instale o QGIS 64-bit.
+As bibliotecas ficam em algo como:
+
+    C:\Program Files\QGIS <versão>\bin
+
+### Configurar as variáveis de ambiente
+Via GUI (painel do Windows)
+
+Adicionar:
+
+PATH:
+
+    C:\OSGeo4W\bin
+
+
+GDAL_DATA:
+
+    C:\OSGeo4W\share\gdal
+
+
+PROJ_LIB:
+
+    C:\OSGeo4W\share\proj
+
+
+
+### Ajustar settings.py
+
+Primeiro, abra a pasta:
+
+    C:\OSGeo4W\bin
+
+
+Procure arquivos como:
+
+<pre><code>gdal308.dll
+gdal309.dll
+gdal310.dll
+geos_c.dll</pre></code>
+
+
+Então, configure:
+
+<pre><code>import os
+
+GDAL_LIBRARY_PATH = r"C:\OSGeo4W\bin\gdal309.dll"  # coloque o nome exato da DLL
+GEOS_LIBRARY_PATH = r"C:\OSGeo4W\bin\geos_c.dll"
+
+INSTALLED_APPS = [
+    "django.contrib.gis",
+    # ...
+]
+
+DATABASES = {
+    "default": {
+        "ENGINE": "django.contrib.gis.db.backends.postgis",
+        "NAME": "seubanco",
+        "USER": "postgres",
+        "PASSWORD": "sua_senha",
+        "HOST": "localhost",
+        "PORT": "5432",
+    }
+}</pre></code>
+
+Você deverá escrever suas credenciais escolhidas quando configurou o banco de dados nessa última parte.
+
+## Criando a tabela no BD
+Abra o terminal psql e rode o comando 
+
+    CREATE DATABASE recicla_ai;
+
+para criar a tabela no banco de dados.
+
+
+## Frontend
+Instale o [Node.js](https://nodejs.org). Rode os comandos
+
+<pre><code>npm install
+npm run build</pre></code>
+
+para produzir os arquivos do react a serem usados pelo backend do django.
+
+
+## Executando o projeto
+Em seu ambiente virtual, vá até a pasta `backend/src` (aonde o arquivo manage.py reside) e rode os comandos:
+<pre><code>python manage.py migrate
+python manage.py runmigrations
+python manage.py runserver</pre></code>
+
+Agora abra o host local no seu navegador web e aplicação deve estar rodando corretamente.
 
 
