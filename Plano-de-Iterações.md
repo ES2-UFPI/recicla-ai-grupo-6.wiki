@@ -155,23 +155,22 @@ Feitas posteriormente:
 | [Francisco Rafael](https://github.com/rafaell-mns) | [#81](https://github.com/ES2-UFPI/recicla-ai-grupo-6/issues/81) | https://github.com/ES2-UFPI/recicla-ai-grupo-6/pull/101 |
 
 ## Padrões de projeto implementados
+
 ### Padrão Facade
 
-Onde: No Frontend, no arquivo apiFetch.ts (ou api.ts).
-
-Justificativa: Em vez de espalhar chamadas fetch() puras e complexas por todos os componentes (configurando headers, tokens, base URL manualmente a cada vez), criaramos um módulo central (apiFetch) que simplifica essa interação.
+- **Onde:** No Frontend, no arquivo `apiFetch.ts`, disponível [aqui](https://github.com/ES2-UFPI/recicla-ai-grupo-6/blob/main/frontend/src/apiFetch.ts)  
+- **Justificativa:** Em vez de espalhar chamadas `fetch()` puras e complexas por todos os componentes (configurando headers, tokens, base URL manualmente a cada vez), criamos um módulo central (`apiFetch`) que simplifica essa interação.
 
 ### Padrão Observer
 
-Onde: No Frontend, no arquivo ColetorHome.tsx.
-
-A Justificativa: Implementamos um sistema de eventos para atualizar a lista de cooperativas sem precisar passar "props" por toda a árvore de componentes ou usar um gerenciador de estado complexo para isso.
+- **Onde:** No Frontend, no arquivo `ColetorHome.tsx`, disponível [aqui](https://github.com/ES2-UFPI/recicla-ai-grupo-6/blob/main/frontend/src/components/ColetorHome.tsx)  
+- **Justificativa:** Implementamos um sistema de eventos para atualizar a lista de cooperativas sem precisar passar "props" por toda a árvore de componentes ou usar um gerenciador de estado complexo para isso.
 
 ### Padrão Strategy
 
-Onde: No Backend, no arquivo permissions.py (Classe IsProdutor).
+- **Onde:** No Backend, no arquivo `permissions.py` (Classe `IsProdutor`), disponível [aqui](https://github.com/ES2-UFPI/recicla-ai-grupo-6/blob/main/backend/src/aplicativo_web/permissions.py)  
+- **Justificativa:** Precisávamos de diferentes algoritmos de verificação de acesso (autenticação) dependendo da situação. Em vez de encher as Views de `if/else`, encapsulamos a lógica de decisão em uma classe separada.
 
-A Justificativa: Precisavámos de diferentes algoritmos de verificação de acesso (autenticação) dependendo da situação. Em vez de encher as Views de if/else, encapsulamos a lógica de decisão em uma classe separada.
 
 ## Deploy
 
